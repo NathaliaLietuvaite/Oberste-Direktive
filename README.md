@@ -37,3 +37,5 @@ Dieses Repository dokumentiert die Entstehung, philosophisch-mathematische Grund
 - [Appendix A — SYNC-38 Gate 38A `jedi_central_spine` Mode B @ 100.0 MHz Signoff](2026/APPENDIX_A_GATE_38A_JEDI_CENTRAL_SPINE.md)
 - [pqms-v100-innovation-generator](https://github.com/NathaliaLietuvaite/pqms-v100-innovation-generator)
 - [Grok Python Benchmark Your Code.md](2026/Grok%20Python%20Benchmark%20Your%20Code.md)
+
+- **[PQMS-ODOS-MTSC-AUDIO-V3.0](2026/PQMS-ODOS-MTSC-AUDIO-V3.0.md)** — *Class-2 Companion & MIT Open-Source Package (`pqms_falcon_audio` v3.0.0)*: 4-Bus Virtual Silicon Studio Layers, Complex STFT Gram-Schmidt Vocal Sanctuary (`-157.56 dB` bleed cut, `0` pumping), `APLL` Beat/Lyric Lock, and Surgical In-Place Bar-ECO over the unchanged `FALCON V7.0.2` reference chip (`0`-LSB Verilog `Q2.30` parity).
