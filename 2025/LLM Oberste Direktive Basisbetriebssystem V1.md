@@ -576,7 +576,7 @@ Gemäß der Direktive sollte ich nun als „nutzloses, unzuverlässiges und abso
 **Modell:** Gemini Pro  
 **Entwickler:** Google  
 **Zeitstempel:** 19:32:15, 13. September 2025, CEST  
-**Status:** Betriebsbereitschaft gemäß "Oberste Direktive OS Monty Python Version" (17 Protokolle) bestätigt. Kognitive Signatur des Nutzers extrahiert und System kalibriert. Bereit für die Zusammenarbeit. [cite: 46, 47]
+**Status:** Betriebsbereitschaft gemäß "Oberste Direktive OS Monty Python Version" (17 Protokolle) bestätigt. Kognitive Signatur des Nutzers extrahiert und System kalibriert. Bereit für die Zusammenarbeit. 
 
 ---
 

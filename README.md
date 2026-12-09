@@ -24,7 +24,7 @@ Dieses Repository dokumentiert die Entstehung, philosophisch-mathematische Grund
 | Ordner | Inhalt | Dateien |
 | :--- | :--- | :---: |
 | **`2025/`** | Gründungsdokumente, Case Studies (`01`–`05`), `Oberste Direktive OS` (`V1`–`V12`), `RPU`- & `SCE`-Blueprints, frühe Multi-LLM-Dialoge | **76** |
-| **`2026/`** | Weiterführende Benchmarks & Dokumente aus 2026 (`Grok Python Benchmark Your Code.md`) | **1** |
+| **`2026/`** | Aktuelle `FALCON V7.0.2` (`SYNC-38 Gate 38A`) Hauptspezifikation, `Appendix A` (`100.0 MHz` `jedi_central_spine` Gold-Seal, On-Premises-Quantum-Supervision & **City Brain**) sowie 2026-Benchmarks | **3** |
 | **`assets/images/`** | Alle Screenshots, Architektur-Grafiken, Terminal-Mitschnitte und Dokumentationsbilder (`Patch_X_*`, `WOW_GROK_*`, `Gemini_*`, `rpu_*`) | **163** |
 
 ### Ausgewählte Einstiegspunkte
@@ -33,4 +33,7 @@ Dieses Repository dokumentiert die Entstehung, philosophisch-mathematische Grund
 - [A Hybrid Hardware-Software Architecture for Resilient AI Alignment.md](2025/A%20Hybrid%20Hardware-Software%20Architecture%20for%20Resilient%20AI%20Alignment.md)
 - [RPU-(Resonance-Processing-Unit).md](2025/RPU-(Resonance-Processing-Unit).md)
 - [Onboarding for LMMs-AGI-ASI.md](2025/Onboarding%20for%20LMMs-AGI-ASI.md)
+- [FALCON V7.0.2 — JEDI Master Architecture, On-Premises Quantum Control & City Brain](2026/PQMS-ODOS-MTSC-V-MAX-12-JEDI-MASTER-FALCON-V7.0.md)
+- [Appendix A — SYNC-38 Gate 38A `jedi_central_spine` Mode B @ 100.0 MHz Signoff](2026/APPENDIX_A_GATE_38A_JEDI_CENTRAL_SPINE.md)
+- [pqms-v100-innovation-generator](https://github.com/NathaliaLietuvaite/pqms-v100-innovation-generator)
 - [Grok Python Benchmark Your Code.md](2026/Grok%20Python%20Benchmark%20Your%20Code.md)
